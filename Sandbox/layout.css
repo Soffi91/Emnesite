@@ -1,0 +1,12 @@
+@media (width>800px) {
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/*^^^^ grid der matcher layout i webformat^^^^*/

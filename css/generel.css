@@ -1,0 +1,612 @@
+@font-face {
+  font-family: buda;
+  src: url(../fonts/Buda-Light.woff);
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: bebas neue;
+  src: url(../fonts/BebasNeue-Regular.woff);
+  font-weight: normal;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ul li {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  margin-top: 1.5em;
+  margin-bottom: 4em;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: solid black;
+  padding: 1em;
+}
+
+.logo-button {
+  padding: 0.3em;
+  background-color: #202020;
+  color: white;
+  border-radius: 0.3em;
+  text-decoration: none;
+  font-size: 2em;
+  font-family: bebas neue;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.bodyindex {
+  background-color: #acbaa0;
+}
+.bodyindex header nav ul a {
+  text-decoration: none;
+  color: #000;
+  background-color: rgba(115, 133, 99, 0.5);
+  border: 2px solid black;
+  border-radius: 0.8em;
+  padding: 0.7em;
+  font-family: buda;
+  font-weight: bold;
+  font-size: medium;
+}
+
+.bodyindex header nav ul a:hover {
+  background-color: rgba(209, 143, 255, 0.7);
+}
+.bodyindex header nav ul a:active {
+  background-color: rgba(242, 135, 5, 0.5);
+}
+
+.bodyrejseguide {
+  background-color: #f5c3b3;
+}
+.bodyrejseguide header nav ul a {
+  text-decoration: none;
+  color: #000;
+  background-color: rgba(183, 134, 118, 0.5);
+  border: 2px solid black;
+  border-radius: 0.8em;
+  padding: 0.7em;
+  font-family: buda;
+  font-weight: bold;
+  font-size: medium;
+}
+
+.bodyrejseguide header nav ul a:hover {
+  background-color: rgba(209, 143, 255, 0.7);
+}
+.bodyrejseguide header nav ul a:active {
+  background-color: rgba(242, 135, 5, 0.5);
+}
+
+.bodypraktisk {
+  background-color: #def3ff;
+}
+
+.bodypraktisk header nav ul a {
+  text-decoration: none;
+  color: #000;
+  background-color: rgb(126, 172, 199, 0.5);
+  border: 2px solid black;
+  border-radius: 0.8em;
+  padding: 0.7em;
+  font-family: buda;
+  font-weight: bold;
+  font-size: medium;
+}
+
+.bodypraktisk header nav ul a:hover {
+  background-color: rgba(209, 143, 255, 0.7);
+}
+.bodypraktisk header nav ul a:active {
+  background-color: rgba(242, 135, 5, 0.5);
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0.5em;
+  gap: 3em;
+  line-height: 1.5em;
+  display: flex;
+}
+main img {
+  width: 100%;
+}
+
+h1 {
+  font-family: bebas neue;
+  font-size: 4em;
+  font-weight: lighter;
+}
+h2 {
+  font-family: buda;
+  font-size: 2.5em;
+}
+
+.rismark {
+  opacity: 0.7;
+  z-index: 1;
+}
+
+.forside h1,
+.forside p {
+  z-index: 2;
+}
+
+.billede2 {
+  display: grid;
+}
+.billede2 img {
+  grid-area: 1 / 1;
+}
+.billede2 .lande {
+  grid-area: 1 / 1;
+  align-self: end;
+  justify-self: stretch;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 0.5em;
+}
+
+.lande {
+  font-family: buda;
+  font-size: 2.5em;
+}
+
+.billede1 {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.billede1 img {
+  width: 100%;
+  display: block;
+}
+
+body {
+  margin: 2em;
+}
+
+.faktalande {
+  background-color: #d3dbcd;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em;
+}
+
+.footer-links p {
+  margin-bottom: 0.5em;
+}
+
+footer {
+  border-top: solid black;
+}
+
+footer a {
+  color: #000;
+}
+
+.h1_praktisk {
+  margin-bottom: -0.7em;
+}
+
+.solnedgang {
+  opacity: 0.7;
+  z-index: 1;
+}
+
+.side2 h1,
+.side2 p {
+  z-index: 2;
+}
+
+.h2_praktisk h2 {
+  margin-left: 0.5em;
+  margin-top: 2.5em;
+  margin-bottom: -1em;
+  font-family: bebas neue;
+}
+.dos-donts {
+  text-align: center;
+  margin-top: 3em;
+}
+
+.dos-donts-container {
+  display: flex;
+  justify-content: center;
+  gap: 3em;
+  flex-wrap: wrap;
+  margin-top: 1.5em;
+}
+
+.box {
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 0.3em;
+  width: 280px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+  text-align: left;
+  font-family: buda;
+}
+
+.box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: bebas neue;
+  font-size: 1.8em;
+  background-color: #f9f9f9;
+  padding: 0.3em 0.6em;
+  border-bottom: 1px solid #000;
+}
+
+.box ul {
+  list-style-type: disc;
+  padding: 1em 1.5em;
+  font-size: 1.1em;
+  line-height: 1.6em;
+}
+
+.dos .box-header {
+  border-top: 4px solid #6da96f;
+}
+
+.donts .box-header {
+  border-top: 4px solid #d97c7c;
+}
+.links {
+  color: #000;
+}
+
+.vaccineafsnit {
+  padding: 4em 1em;
+  display: flex;
+  justify-content: center;
+}
+
+.vaccine-box {
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  max-width: 1100px;
+  width: 100%;
+  padding: 2em;
+  border-radius: 0.5em;
+}
+
+.vaccine-box .tekst {
+  flex: 1;
+  min-width: 250px;
+}
+
+.vaccine-box .vaccine_billede {
+  flex: 1;
+  min-width: 250px;
+}
+
+.vaccine-box .vaccine_billede img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.3em;
+}
+
+.vaccine-box .copyright {
+  font-size: 0.8em;
+  color: #666;
+  margin-top: 0.5em;
+  text-align: right;
+}
+
+.vaccine-box p {
+  line-height: 1.6;
+}
+.vaccine-box h3 {
+  font-size: 1.75em;
+  margin-bottom: 0.5em;
+  font-family: buda;
+}
+
+.pakkeliste-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin: 3rem auto;
+  max-width: 1200px;
+}
+
+.pakkeliste-box {
+  background-color: white;
+  padding: 5.7em;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.pakkeliste-box p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.pakkeliste-knap {
+  text-decoration: none;
+  color: #000;
+  background-color: #d9d9d9;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: 2px solid black;
+  border-radius: 2rem;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 3px;
+  transition: background-color 0.3s;
+}
+
+.pakkeliste-knap:hover {
+  background-color: #bfbfbf;
+}
+
+.thailand-section {
+  background-color: #f5c3b3;
+  background-size: cover;
+  background-position: center;
+  padding: 3em 2em;
+}
+
+.thailand-section h2 {
+  font-family: buda;
+  font-size: 2.5em;
+  margin-bottom: 1em;
+}
+
+.cambodja-section {
+  background-color: #f5c3b3;
+  background-size: cover;
+  background-position: center;
+  padding: 3em 2em;
+}
+
+.cambodja-section h2 {
+  font-family: buda;
+  font-size: 2.5em;
+  margin-bottom: 1em;
+}
+
+.vietnam-section {
+  background-color: #f5c3b3;
+  background-size: cover;
+  background-position: center;
+  padding: 3em 2em;
+}
+
+.vietnam-section h2 {
+  font-family: buda;
+  font-size: 2.5em;
+  margin-bottom: 1em;
+}
+
+.info-box {
+  background-color: #fff;
+  border: 1px solid #000;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.15);
+  padding: 1.5em;
+  border-radius: 0.3em;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.info-header {
+  background-color: #000000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.4em 0.6em;
+  margin: -1.5em -1.5em 1em -1.5em;
+}
+
+.info-header img {
+  width: 20px;
+  height: 20px;
+}
+
+.info-header h3 {
+  font-family: bebas neue;
+  font-size: 1.3em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-box p {
+  margin-top: 0.5em;
+  font-weight: bold;
+}
+
+.info-box ul {
+  list-style-type: disc;
+  margin-left: 1.5em;
+  line-height: 1.6em;
+}
+
+@media (max-width: 800px) {
+  nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0.5em;
+    line-height: 1.5em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .bodyindex header nav ul a {
+    background-color: rgba(115, 133, 99, 0.5);
+    color: black;
+    padding: 0.7em;
+    text-align: center;
+    display: block;
+  }
+
+  .bodyrejseguide header nav ul a {
+    color: black;
+    padding: 0.7em;
+    text-align: center;
+    display: block;
+  }
+
+  .bodypraktisk header nav ul a {
+    background-color: rgba(126, 172, 199, 0.5);
+    color: black;
+    padding: 0.7em;
+    text-align: center;
+    display: block;
+  }
+
+  .mobil {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .menu nav ul li a {
+    font-size: 0.8em;
+  }
+
+  .logo-button {
+    background-color: #202020;
+    color: white;
+    border-radius: 0.3em;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-family: bebas neue;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+    width: 2.3em;
+    height: 2.3em;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .thailand-section h2 {
+    font-size: 1.5em;
+  }
+
+  .cambodja-section h2 {
+    font-size: 1.5em;
+  }
+
+  .vietnam-section h2 {
+    font-size: 1.5em;
+  }
+
+  .thailand-section h3 {
+    font-size: 1em;
+  }
+
+  .cambodja-section h3 {
+    font-size: 1em;
+  }
+
+  .vietnam-section h3 {
+    font-size: 1em;
+  }
+
+  .thailand-section p {
+    font-size: 0.8em;
+  }
+
+  .cambodja-section p {
+    font-size: 0.8em;
+  }
+
+  .vietnam-section p {
+    font-size: 0.8em;
+  }
+
+  .thailand-section ul {
+    font-size: 0.8em;
+  }
+
+  .cambodja-section ul {
+    font-size: 0.8em;
+  }
+
+  .vietnam-section ul {
+    font-size: 0.8em;
+  }
+
+  .pakkeliste-box {
+    background-color: white;
+    padding: 2em;
+    max-width: 500px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    text-align: center;
+  }
+
+  .pakkeliste-knap {
+    text-decoration: none;
+    color: #000;
+    background-color: #d9d9d9;
+    padding: 0.5em 1em;
+    font-size: 0.8em;
+    font-weight: bold;
+    border: 2px solid black;
+    border-radius: 2em;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 3px;
+    transition: background-color 0.3s;
+  }
+
+  .vaccine-box p {
+    line-height: 1.6;
+    font-size: 0.85em;
+  }
+  .vaccine-box h3 {
+    font-size: 1.75em;
+    margin-bottom: 0.5em;
+    font-family: buda;
+  }
+
+  .box ul {
+    font-size: 0.85em;
+  }
+  .box-header {
+    font-size: 1.5em;
+  }
+
+  .dos-donts h2 {
+    font-size: 2em;
+  }
+
+  .footer-content {
+    font-size: 0.7em;
+  }
+}
